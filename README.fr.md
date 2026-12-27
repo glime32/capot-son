@@ -12,6 +12,8 @@ Il écoute UPower sur D-Bus, sans minuterie. Écrit en Rust.
 
 ## Installer
 
+**Télécharger :** [dernière version](https://github.com/glime32/capot-son/releases/latest), déjà compilé pour Linux x86-64.
+
 ```sh
 git clone https://github.com/glime32/capot-son
 cd capot-son

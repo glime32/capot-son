@@ -12,6 +12,8 @@ It listens to UPower on D-Bus, with no timer. Written in Rust.
 
 ## Install
 
+**Download:** [latest release](https://github.com/glime32/capot-son/releases/latest), built for Linux x86-64.
+
 ```sh
 git clone https://github.com/glime32/capot-son
 cd capot-son
